@@ -60,3 +60,4 @@
 `AI-powered Yoga Pose Detector with Gym Buddies feature for fitness & fun 💪🧘`
 
 ---
+"# Fit-Ai" 
